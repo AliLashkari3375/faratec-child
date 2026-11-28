@@ -1,0 +1,54 @@
+/* FARATEC Child — preloader. Copyright (c) 2026 Ali Lashkari. All Rights Reserved. */
+:root {
+	--fc-bg: #0b0d12;      /* curtain color */
+	--fc-logo: #ffffff;    /* logo stroke color */
+	--fc-accent: #00b4ff;  /* optional accent (fill glow) */
+}
+
+.fc-preloader { display: none; }
+
+html.fc-pre { overflow: hidden; }
+html.fc-pre .fc-preloader {
+	display: block;
+	position: fixed;
+	inset: 0;
+	z-index: 2147483000;
+	pointer-events: all;
+	color: var(--fc-logo);
+}
+
+/* 2 rows × 9 columns curtain */
+.fc-tiles {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	grid-template-columns: repeat(9, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+}
+.fc-tile {
+	background: var(--fc-bg);
+	/* 1px overlap hides hairline gaps between tiles */
+	margin: -0.5px;
+	will-change: transform;
+}
+.fc-tile--top { transform-origin: 50% 0; }
+.fc-tile--bottom { transform-origin: 50% 100%; }
+
+.fc-logo {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: min(60vw, 420px);
+	height: auto;
+	transform: translate(-50%, -50%);
+	overflow: visible;
+}
+.fc-logo__paths path {
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+}
+
+/* Without GSAP (or reduced motion) the logo is simply visible */
+@media (prefers-reduced-motion: reduce) {
+	.fc-logo__paths path { stroke-dashoffset: 0; }
+}
