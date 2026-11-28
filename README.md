@@ -4,6 +4,21 @@
 
 A Hello Elementor child theme with an animated SVG logo preloader: the logo is drawn stroke by stroke, then a GSAP curtain made of a 2 × 9 tile grid opens from the center outward to reveal the site.
 
+> **ℹ️ Note — this is not the original theme.**
+> This repository is a **demonstration version** published only to explain and showcase the preloader technique (stroke draw-on SVG logo + GSAP tile curtain). It is **not** any client's production theme. It contains **no client files, content, data or official branding**: the "FARATEC" wordmark is a generic sample drawn for this demo, and the page in the screenshots is a plain mock page.
+
+## Screenshots
+
+| Logo drawing | Logo complete |
+|---|---|
+| ![Logo draw-on](screenshots/01-logo-draw.png) | ![Logo complete](screenshots/02-logo-complete.png) |
+
+| Curtain opening from the center | Curtain almost open |
+|---|---|
+| ![Curtain opening](screenshots/03-curtain-opening.png) | ![Curtain nearly open](screenshots/04-curtain-nearly-open.png) |
+
+<img src="screenshots/05-mobile.png" alt="Mobile" width="220">
+
 ## ⚠️ License
 
 Published **for source viewing (portfolio) only** and **All Rights Reserved**. Copying, modifying, distributing or using this theme on any site without the author's written permission is **not allowed**. See [`LICENSE`](./LICENSE). GSAP is © GreenSock and used under its own "no charge" license.
@@ -51,6 +66,21 @@ add_filter( 'faratec_preloader_min_ms', fn() => 2200 );               // minimum
 # FARATEC Child (چایلد تم فاراتک)
 
 [English](#faratec-child) | **فارسی**
+
+> **ℹ️ توجه — این نسخه‌ی اصلی تم نیست.**
+> این ریپو یک **نسخه‌ی نمایشی** است که فقط برای توضیح و نمایش تکنیک پری‌لودر (لوگوی SVG با افکت کشیده‌شدن خطوط + پرده‌ی تایلی GSAP) منتشر شده است. **تم اصلی و تولیدی هیچ مشتری‌ای نیست.** هیچ فایل، محتوا، داده یا برند رسمی مشتری داخل آن نیست: نوشته‌ی «FARATEC» یک لوگوتایپ نمونه‌ی عمومی است که فقط برای این دمو ساخته شده و صفحه‌ی داخل اسکرین‌شات‌ها یک صفحه‌ی ساختگی ساده است.
+
+## اسکرین‌شات‌ها
+
+| رسم شدن لوگو | لوگوی کامل |
+|---|---|
+| ![رسم لوگو](screenshots/01-logo-draw.png) | ![لوگوی کامل](screenshots/02-logo-complete.png) |
+
+| باز شدن پرده از مرکز | پرده‌ی تقریباً باز |
+|---|---|
+| ![باز شدن پرده](screenshots/03-curtain-opening.png) | ![پرده تقریباً باز](screenshots/04-curtain-nearly-open.png) |
+
+<img src="screenshots/05-mobile.png" alt="موبایل" width="220">
 
 چایلد تم Hello Elementor با پری‌لودر لوگوی SVG انیمیشنی: لوگو با افکت کشیده‌شدن خطوط رسم می‌شود و بعد یک پرده‌ی GSAP متشکل از شبکه‌ی ۲ × ۹ تایل از مرکز به بیرون باز می‌شود.
 
